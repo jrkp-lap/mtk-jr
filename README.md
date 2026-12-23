@@ -136,7 +136,7 @@ if __name__ == "__main__":
 Credits
 Copied From: MTK Client (mtkclient) by Bjoern Kerler (B.Kerler) and contributors — this project is copied from MTK Client.
 
-Modified By: xcan2 — modifications and extensions to xcan2 / MTK JR.
+Modified By: xcan2 — modifications and extensions to jrkp-lap / MTK JR.
 
 Exploit & Ecosystem Credits: kamakiri [xyzz], linecode exploit [chimera], hakujoudai exploit [chimera] ([R0rt1z2], [Shomy]), Chaosmaster, Geert-Jan Kreileman, and all upstream contributors.
 
